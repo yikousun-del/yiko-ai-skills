@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yiko AI短视频制作系统"
+  short_description: "从剧本到成片的可复用AI视频工作流"
+  default_prompt: "使用这套工作流，将我的选题或剧本拆成故事、风格、资产、分镜、逐镜提示词和剪辑交接单。"
